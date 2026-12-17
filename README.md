@@ -7,6 +7,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1202-smallest-string-with-swaps](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/1202-smallest-string-with-swaps) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Hash Table
 |  |
 | ------- |
@@ -43,4 +44,8 @@
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+## Enumeration
+|  |
+| ------- |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 <!---LeetCode Topics End-->
