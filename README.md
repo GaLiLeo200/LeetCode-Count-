@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/0001-two-sum) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1202-smallest-string-with-swaps](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/1202-smallest-string-with-swaps) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -14,6 +15,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/0001-two-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/1202-smallest-string-with-swaps) |
 ## String
 |  |
