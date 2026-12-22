@@ -16,10 +16,12 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1202-smallest-string-with-swaps](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/1202-smallest-string-with-swaps) |
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1202-smallest-string-with-swaps](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/1202-smallest-string-with-swaps) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
@@ -74,4 +76,8 @@
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/2104-sum-of-subarray-ranges) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
