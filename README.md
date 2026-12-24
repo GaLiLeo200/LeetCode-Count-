@@ -98,6 +98,7 @@
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/0319-bulb-switcher) |
 | [1201-ugly-number-iii](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/1201-ugly-number-iii) |
 ## Combinatorics
 |  |
@@ -123,4 +124,8 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/1201-ugly-number-iii) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
