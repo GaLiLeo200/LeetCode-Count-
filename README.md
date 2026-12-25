@@ -32,10 +32,12 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/1202-smallest-string-with-swaps) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/1202-smallest-string-with-swaps) |
 ## Union-Find
 |  |
@@ -99,6 +101,7 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/1201-ugly-number-iii) |
 ## Combinatorics
 |  |
@@ -128,4 +131,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/0319-bulb-switcher) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
