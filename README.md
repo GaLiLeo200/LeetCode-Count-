@@ -8,6 +8,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1202-smallest-string-with-swaps](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/1202-smallest-string-with-swaps) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/2104-sum-of-subarray-ranges) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -19,6 +20,7 @@
 | [0001-two-sum](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1202-smallest-string-with-swaps](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/1202-smallest-string-with-swaps) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
@@ -27,6 +29,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1202-smallest-string-with-swaps](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/1202-smallest-string-with-swaps) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -99,6 +102,7 @@
 ## Counting
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
 |  |
