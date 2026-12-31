@@ -147,4 +147,8 @@
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/3894-traffic-signal-color) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
