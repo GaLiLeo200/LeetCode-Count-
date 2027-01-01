@@ -69,6 +69,7 @@
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/1201-ugly-number-iii) |
 ## Enumeration
 |  |
@@ -151,4 +152,8 @@
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/GaLiLeo200/LeetCode-Count-/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
